@@ -1,0 +1,51 @@
+{
+  "name": "gaxtawu",
+  "version": "1.4.0-alpha.4",
+  "description": "Useless WhatsApp Bot",
+  "main": "index.js",
+  "directories": {
+    "commands": "commands",
+    "events": "events",
+    "tools": "tools"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "install:adapter": "node install-adapter.js",
+    "start": "node .",
+    "start:pm2": "pm2 start ./index.js --name $(basename $(pwd))"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itsreimau/gaxtawu.git"
+  },
+  "keywords": [
+    "whatsapp",
+    "whatsapp-bot"
+  ],
+  "author": "Muhamad Ikbal Maulana | ItsReimau",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/itsreimau/gaxtawu/issues"
+  },
+  "homepage": "https://github.com/itsreimau/gaxtawu#readme",
+  "dependencies": {
+    "@itsreimau/gktw": "github:itsreimau/gktw",
+    "@mengkodingan/consolefy": "^1.0.1",
+    "@zanixongroup/uploader": "^2.1.1",
+    "axios": "^1.11.0",
+    "cfonts": "^3.3.0",
+    "didyoumean": "^1.2.2",
+    "jimp": "^0.22.12",
+    "link-preview-js": "^3.0.1",
+    "mime-types": "^2.1.35",
+    "moment-timezone": "^0.6.0",
+    "safety-safe": "^2.0.0",
+    "simpl.db": "^2.13.0",
+    "wa-sticker-formatter": "^4.4.4"
+  },
+  "optionalDependencies": {
+    "baileys-firebase": "^1.0.1",
+    "baileys-mongodb": "^1.0.9",
+    "baileys-mysql": "^1.0.4"
+  }
+}
